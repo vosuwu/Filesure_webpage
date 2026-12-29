@@ -1,0 +1,517 @@
+{
+  "note": "This company and every figure are made up.",
+  "company": "Tarangini Packaging Private Limited",
+  "standards": {
+    "money": "lakhs of rupees",
+    "dates": "DD/MM/YYYY",
+    "financial_year": "April to March"
+  },
+  "completeness": {
+    "years": [
+      {
+        "financial_year": "2016-17",
+        "accounts": "S1014",
+        "annual_return": "S1015"
+      },
+      {
+        "financial_year": "2017-18",
+        "accounts": "S1042",
+        "annual_return": "S1043"
+      },
+      {
+        "financial_year": "2018-19",
+        "accounts": "S1081",
+        "annual_return": null
+      },
+      {
+        "financial_year": "2019-20",
+        "accounts": "S1129",
+        "annual_return": null
+      },
+      {
+        "financial_year": "2020-21",
+        "accounts": null,
+        "annual_return": null
+      },
+      {
+        "financial_year": "2021-22",
+        "accounts": "S1171",
+        "annual_return": null
+      },
+      {
+        "financial_year": "2022-23",
+        "accounts": "S1204",
+        "annual_return": "S1205"
+      },
+      {
+        "financial_year": "2023-24",
+        "accounts": "S1239",
+        "annual_return": null
+      },
+      {
+        "financial_year": "2024-25",
+        "accounts": "S1266",
+        "annual_return": null
+      }
+    ],
+    "missing_accounts": [
+      "2020-21"
+    ],
+    "missing_annual_returns": [
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2021-22",
+      "2023-24",
+      "2024-25"
+    ]
+  },
+  "removed": [
+    {
+      "id": "S1081",
+      "why": "Same filing listed twice, with the date written two ways or repeated. Counted once"
+    }
+  ],
+  "was_out_of_order": true,
+  "skipped_entries": 0,
+  "filings": [
+    {
+      "id": "S1001",
+      "form": "Incorporation",
+      "filed": "11/07/2016",
+      "financial_year": "2016-17",
+      "directors": [
+        "Meera Joshi",
+        "Arvind Rao"
+      ],
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2016-07-11",
+          "to": "11/07/2016",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "unit",
+          "field": "capital_lakhs",
+          "from": "100000 rupees",
+          "to": "1 lakhs",
+          "why": "Amounts standardised to lakhs"
+        },
+        {
+          "kind": "added",
+          "field": "financial_year",
+          "from": null,
+          "to": "2016-17",
+          "why": "Worked out from the filing date (April to March)"
+        }
+      ],
+      "flags": [],
+      "capital_lakhs": 1
+    },
+    {
+      "id": "S1014",
+      "form": "Accounts",
+      "filed": "28/10/2017",
+      "financial_year": "2016-17",
+      "unit": "lakhs",
+      "revenue": 18.4,
+      "profit": -3.1,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2017-10-28",
+          "to": "28/10/2017",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "unit",
+          "field": "revenue",
+          "from": "1840000 rupees",
+          "to": "18.4 lakhs",
+          "why": "Amounts standardised to lakhs"
+        },
+        {
+          "kind": "unit",
+          "field": "profit",
+          "from": "-310000 rupees",
+          "to": "-3.1 lakhs",
+          "why": "Amounts standardised to lakhs"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1015",
+      "form": "Annual return",
+      "filed": "26/11/2017",
+      "financial_year": "2016-17",
+      "shareholders": 2,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2017-11-26",
+          "to": "26/11/2017",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1042",
+      "form": "Accounts",
+      "filed": "30/10/2018",
+      "financial_year": "2017-18",
+      "unit": "lakhs",
+      "revenue": 96.4,
+      "profit": 4.1,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2018-10-30",
+          "to": "30/10/2018",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1043",
+      "form": "Annual return",
+      "filed": "29/11/2018",
+      "financial_year": "2017-18",
+      "shareholders": 2,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2018-11-29",
+          "to": "29/11/2018",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1077",
+      "form": "Share allotment",
+      "filed": "15/02/2019",
+      "financial_year": "2018-19",
+      "shares": 15000,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2019-02-15",
+          "to": "15/02/2019",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "unit",
+          "field": "raised_lakhs",
+          "from": "4500000 rupees",
+          "to": "45 lakhs",
+          "why": "Amounts standardised to lakhs"
+        },
+        {
+          "kind": "added",
+          "field": "financial_year",
+          "from": null,
+          "to": "2018-19",
+          "why": "Worked out from the filing date (April to March)"
+        }
+      ],
+      "flags": [],
+      "raised_lakhs": 45
+    },
+    {
+      "id": "S1190",
+      "form": "Loan repaid",
+      "filed": "30/06/2019",
+      "financial_year": null,
+      "lender": "Sample Bank",
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2019-06-30",
+          "to": "30/06/2019",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "unit",
+          "field": "amount_lakhs",
+          "from": "12000000 rupees",
+          "to": "120 lakhs",
+          "why": "Amounts standardised to lakhs"
+        }
+      ],
+      "flags": [
+        {
+          "problem": "Loan repaid before it was taken",
+          "detail": "Marked repaid on 30/06/2019, 204 days before it was registered on 20/01/2020. One date must be wrong, and the data cannot show which."
+        }
+      ],
+      "amount_lakhs": 120,
+      "date_in_doubt": true
+    },
+    {
+      "id": "S1081",
+      "form": "Accounts",
+      "filed": "29/10/2019",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": 214.7,
+      "profit": 18.2,
+      "changes": [],
+      "flags": []
+    },
+    {
+      "id": "S1102",
+      "form": "Loan registered",
+      "filed": "20/01/2020",
+      "financial_year": "2019-20",
+      "lender": "Sample Bank",
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2020-01-20",
+          "to": "20/01/2020",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "unit",
+          "field": "amount_lakhs",
+          "from": "12000000 rupees",
+          "to": "120 lakhs",
+          "why": "Amounts standardised to lakhs"
+        },
+        {
+          "kind": "added",
+          "field": "financial_year",
+          "from": null,
+          "to": "2019-20",
+          "why": "Worked out from the filing date (April to March)"
+        }
+      ],
+      "flags": [],
+      "amount_lakhs": 120
+    },
+    {
+      "id": "S1130",
+      "form": "Director left",
+      "filed": "02/12/2020",
+      "financial_year": "2020-21",
+      "name": "Arvind Rao",
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2020-12-02",
+          "to": "02/12/2020",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "added",
+          "field": "financial_year",
+          "from": null,
+          "to": "2020-21",
+          "why": "Worked out from the filing date (April to March)"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1131",
+      "form": "Director joined",
+      "filed": "02/12/2020",
+      "financial_year": "2020-21",
+      "name": "Farah Khan",
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2020-12-02",
+          "to": "02/12/2020",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "added",
+          "field": "financial_year",
+          "from": null,
+          "to": "2020-21",
+          "why": "Worked out from the filing date (April to March)"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1129",
+      "form": "Accounts",
+      "filed": "12/01/2021",
+      "financial_year": "2019-20",
+      "unit": "lakhs",
+      "revenue": 198.3,
+      "profit": -22.6,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2021-01-12",
+          "to": "12/01/2021",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1166",
+      "form": "Accounts",
+      "filed": "27/10/2022",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 402.9,
+      "profit": 31.5,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2022-10-27",
+          "to": "27/10/2022",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "replaced",
+          "field": "record",
+          "from": "in use",
+          "to": "replaced by S1171",
+          "why": "A later filing marked \"Revised\" covers the same year"
+        }
+      ],
+      "flags": [],
+      "replaced_by": "S1171"
+    },
+    {
+      "id": "S1171",
+      "form": "Accounts",
+      "filed": "15/12/2022",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 412.9,
+      "profit": 29.8,
+      "note": "Revised",
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2022-12-15",
+          "to": "15/12/2022",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1204",
+      "form": "Accounts",
+      "filed": "29/10/2023",
+      "financial_year": "2022-23",
+      "unit": "lakhs",
+      "revenue": 638,
+      "profit": 54,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2023-10-29",
+          "to": "29/10/2023",
+          "why": "Dates standardised to DD/MM/YYYY"
+        },
+        {
+          "kind": "unit",
+          "field": "revenue",
+          "from": "6.38 crores",
+          "to": "638 lakhs",
+          "why": "Amounts standardised to lakhs"
+        },
+        {
+          "kind": "unit",
+          "field": "profit",
+          "from": "0.54 crores",
+          "to": "54 lakhs",
+          "why": "Amounts standardised to lakhs"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1205",
+      "form": "Annual return",
+      "filed": "28/11/2023",
+      "financial_year": "2022-23",
+      "shareholders": 5,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2023-11-28",
+          "to": "28/11/2023",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "S1239",
+      "form": "Accounts",
+      "filed": "30/10/2024",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 8.91,
+      "profit": 0.77,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2024-10-30",
+          "to": "30/10/2024",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": [
+        {
+          "problem": "Figures look 100 times too small",
+          "detail": "Revenue is filed as ₹8.91 lakh, between years of ₹638 lakh and ₹1,124.6 lakh. It is probably ₹8.91 crore (₹891 lakh), but this is not confirmed."
+        }
+      ],
+      "likely": {
+        "revenue": 891,
+        "profit": 77
+      }
+    },
+    {
+      "id": "S1266",
+      "form": "Accounts",
+      "filed": "30/10/2025",
+      "financial_year": "2024-25",
+      "unit": "lakhs",
+      "revenue": 1124.6,
+      "profit": 102.3,
+      "changes": [
+        {
+          "kind": "format",
+          "field": "filed",
+          "from": "2025-10-30",
+          "to": "30/10/2025",
+          "why": "Dates standardised to DD/MM/YYYY"
+        }
+      ],
+      "flags": []
+    }
+  ]
+}
